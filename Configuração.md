@@ -46,7 +46,8 @@ O topo da página Configuração Globais liga ou desliga cada mecânica sem prec
   "playerSharedTieringEnabled": false,
   "tierShareBlocklist": ["Steve"],
   "caracatronScreenColor": "cerulean",
-  "caracatronScanSpeed": 2
+  "caracatronScanSpeed": 2,
+  "caracatronDisabledPages": ["guide"]
 }
 ```
 
@@ -140,6 +141,8 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
   - No exemplo: `cerulean`.
 - **`caracatronScanSpeed`** (Velocidade de Scan do Caracatron, `2`): de 1 a 5, quantas vezes mais rápido o Caracatron escaneia do que uma Pokédex.
   - No exemplo: `2`, duas vezes mais rápido.
+- **`caracatronDisabledPages`** (opções Página Caracatron, Drops, Materiais e Guia, vazia): as páginas que cada jogador desligou, entre `caraca`, `drops`, `materials` e `guide`. A página Pokédex não pode ser desligada, e com `caraca` desligada o Caracatron abre na Pokédex. Como a cor da tela, é uma escolha de cada jogador.
+  - No exemplo: `["guide"]`, então as setas pulam a página Guia.
 
 ## Servidores e comandos
 

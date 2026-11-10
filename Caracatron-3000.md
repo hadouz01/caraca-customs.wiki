@@ -29,6 +29,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
   - The arrows at the top of the screen go through the Caracatron, Cobblemon's Pokédex, Drops, Materials and the Guide (still under construction).
   - Scrolling the mouse wheel over the arrows switches pages too.
   - The select at the top center shows the current page.
+  - Pages you don't use (Caracatron, Drops, Materials or Guide) can be turned off in Mod Menu, just for you; the arrows skip them. With the Caracatron page off, the device opens on the Pokédex page.
 
 </td></tr></table>
 
@@ -197,6 +198,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 - **Picking a color**
   - In the select at the top center of every page, by scrolling the mouse wheel over it, or in Mod Menu.
   - It's a personal option, kept by each player even on servers.
+  - The small lock next to the page name keeps the mouse wheel from changing the color. Click it to lock or unlock.
 
 </td></tr></table>
 

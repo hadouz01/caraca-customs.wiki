@@ -46,7 +46,8 @@ The top of the Global Configs page turns each mechanic on or off without restart
   "playerSharedTieringEnabled": false,
   "tierShareBlocklist": ["Steve"],
   "caracatronScreenColor": "cerulean",
-  "caracatronScanSpeed": 2
+  "caracatronScanSpeed": 2,
+  "caracatronDisabledPages": ["guide"]
 }
 ```
 
@@ -140,6 +141,8 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
   - In the example: `cerulean`.
 - **`caracatronScanSpeed`** (Caracatron Scan Speed, `2`): from 1 to 5, how many times faster the Caracatron scans than a Pokédex.
   - In the example: `2`, twice as fast.
+- **`caracatronDisabledPages`** (Caracatron, Drops, Materials and Guide Page toggles, empty): pages each player turned off, from `caraca`, `drops`, `materials` and `guide`. The Pokédex page can't be turned off, and with `caraca` off the Caracatron opens on the Pokédex. Like the screen color, it's each player's own choice.
+  - In the example: `["guide"]`, so the arrows skip the Guide page.
 
 ## Servers and commands
 

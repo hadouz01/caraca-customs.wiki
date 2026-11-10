@@ -29,6 +29,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
   - As setas no topo da tela passam pelo Caracatron, a Pokédex do Cobblemon, Drops, Materiais e o Guia (ainda em construção).
   - Girar a roda do mouse em cima das setas também troca de página.
   - O seletor no meio do topo mostra a página atual.
+  - Páginas que você não usa (Caracatron, Drops, Materiais ou Guia) podem ser desligadas no Mod Menu, só para você; as setas pulam elas. Com a página Caracatron desligada, o aparelho abre na página Pokédex.
 
 </td></tr></table>
 
@@ -197,6 +198,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 - **Escolhendo a cor**
   - No seletor no meio do topo de todas as páginas, girando a roda do mouse em cima dele, ou no Mod Menu.
   - É uma opção pessoal, que cada jogador mantém mesmo em servidores.
+  - O cadeadinho ao lado do nome da página impede a roda do mouse de trocar a cor. Clique nele para travar ou destravar.
 
 </td></tr></table>
 
