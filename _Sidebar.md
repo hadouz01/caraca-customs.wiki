@@ -1,4 +1,4 @@
-**[Home](Home)**
+**[Home (EN-US)](Home)**
 
 - [Poké Balls](Poke-Balls)
 - [Berries](Berries)
@@ -8,7 +8,7 @@
 - [Following Pokémon](Following-Pokemon)
 - [Configuration](Configuration)
 
-**[Português (Brasil)](Início)**
+**[Home (PT-BR)](Início)**
 
 - [Pokébolas](Pokébolas)
 - [Bagas](Bagas)
