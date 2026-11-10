@@ -15,6 +15,16 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 
 <table><tr></tr><tr><td>
 
+- **Placing it**
+  - Crouch and right-click a block to place the Caracatron in the world.
+  - It floats there, gently bobbing, tilted back with its screen turned to you, and lights up its surroundings like a torch.
+  - Its screen shows each player's own color. Right-click it to open the Caracatron.
+  - Break it in 2.5 seconds, by hand or with any tool, to get it back.
+
+</td></tr></table>
+
+<table><tr></tr><tr><td>
+
 - **Dynamic light**
   - With LambDynamicLights installed, the Caracatron lights up its surroundings at level 15.
   - Works while it's held or dropped on the ground.
@@ -102,7 +112,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 
 - **How to attract it**
   - The three best seasonings for the selected Pokémon come first.
-  - Then the Campfire Pot grids of the Poké Snack and the Fishing Bait, with those seasonings in the three slots on the right and the result after an arrow.
+  - Then the Campfire Pot grids of the Poké Snack and the Fishing Bait, with those seasonings in a row of three slots next to the grid's first row, and the result after an arrow.
   - Then every seasoning that boosts it, each after its icon: berries for its type or egg group (10× spawn rate each, multiplying each other), EV berries that leave only Pokémon giving that EV, and golden foods that favor rarer spawns.
   - Hovering any ingredient or seasoning shows how to get it: the biomes where a berry grows naturally and the berries that mutate into it when planted side by side, or the recipe of other items.
   - Clicking an item name or a grid slot opens it on the Materials page.
@@ -161,7 +171,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
   - Plants growing on the ground (crops, bushes and Cobblemon's berries) show the model of each growth stage at the top.
   - Hovering a growth stage shows its model bigger.
   - Items dropped by a block (like Raw Iron) show the block they drop from (Iron Ore).
-  - Items picked from grown plants with a right click (apricorns, berries, Galarica Nuts, sweet berries, glow berries) show the grown plant, how many a harvest gives and how often. With RightClickHarvest installed, crops, cocoa and nether wart show up too, minus the seed it replants.
+  - Items picked from grown plants with a right click (apricorns, berries, Galarica Nuts, sweet berries, glow berries) show the grown plant (hover it to see it bigger), how many a harvest gives and how often. With RightClickHarvest installed, crops, cocoa and nether wart show up too, minus the seed it replants.
   - Berry groves, and how many Pokémon drop the item; clicking that line opens the Drops page searching it.
   - Berries that only come from mutations show the icons of the two berries to plant side by side; hover an icon for its name.
 
@@ -181,7 +191,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 - **Recipes tab**
   - Every recipe making it, main one first.
   - Each with its grid, an arrow and the result with how many it makes.
-  - Clicking an ingredient opens it.
+  - Hovering an ingredient lights its square up; clicking it opens it.
   - Furnace recipes show which fuels work when hovering the flame.
 
 </td></tr></table>

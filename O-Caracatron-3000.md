@@ -15,6 +15,16 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 
 <table><tr></tr><tr><td>
 
+- **Colocando no mundo**
+  - Agache e clique com o botão direito num bloco para colocar o Caracatron no mundo.
+  - Ele fica flutuando de leve, inclinado para trás com a tela virada para você, e ilumina em volta como uma tocha.
+  - A tela mostra a cor de cada jogador. Clique com o botão direito nele para abrir o Caracatron.
+  - Ele quebra em 2,5 segundos, com a mão ou qualquer ferramenta, e volta para você.
+
+</td></tr></table>
+
+<table><tr></tr><tr><td>
+
 - **Luz dinâmica**
   - Com o LambDynamicLights instalado, o Caracatron ilumina em volta com nível 15.
   - Funciona com ele na mão ou jogado no chão.
@@ -102,7 +112,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 
 - **Como atraí-lo**
   - Primeiro vêm os três melhores temperos para o Pokémon selecionado.
-  - Depois as grades da Panela para Fogueira do Poké-lanche e da Isca de Pesca, com esses temperos nos três espaços à direita e o resultado depois de uma seta.
+  - Depois as grades da Panela para Fogueira do Poké-lanche e da Isca de Pesca, com esses temperos numa linha de três espaços ao lado da primeira linha da grade, e o resultado depois de uma seta.
   - Depois todos os temperos que o atraem, cada um depois do seu ícone: bagas do tipo ou do grupo de ovo dele (10× a taxa de aparição cada, multiplicando uma pela outra), bagas de EV que deixam aparecer só os Pokémon que dão aquele EV, e comidas douradas que favorecem aparições mais raras.
   - Passar o mouse sobre qualquer ingrediente ou tempero mostra como conseguir o item: os biomas onde a baga nasce naturalmente e as bagas que viram ela por mutação quando plantadas lado a lado, ou a receita dos outros itens.
   - Clicar no nome de um item ou num espaço da grade abre o item na página Materiais.
@@ -161,7 +171,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
   - Plantas que crescem no chão (plantações, arbustos e as bagas do Cobblemon) mostram o modelo de cada estágio de crescimento no topo.
   - Passar o mouse num estágio de crescimento mostra o modelo dele maior.
   - Itens que um bloco dropa (como o Ferro Bruto) mostram o bloco de onde eles saem (Minério de Ferro).
-  - Itens colhidos de plantas crescidas com o botão direito (Bolotas, bagas, Galanozes, Bagas Doces e Bagas Brilhantes) mostram a planta crescida, quantos itens uma colheita dá e com que chance. Com o RightClickHarvest instalado, plantações, Grãos de Cacau e Fungo do Nether também aparecem, sem a semente que ele replanta.
+  - Itens colhidos de plantas crescidas com o botão direito (Bolotas, bagas, Galanozes, Bagas Doces e Bagas Brilhantes) mostram a planta crescida (passe o mouse para ver maior), quantos itens uma colheita dá e com que chance. Com o RightClickHarvest instalado, plantações, Grãos de Cacau e Fungo do Nether também aparecem, sem a semente que ele replanta.
   - Os bosques de bagas e quantos Pokémon dropam o item; clicar nessa linha abre a página Drops pesquisando aquele item.
   - Bagas que só vêm de mutação mostram os ícones das duas bagas para plantar lado a lado; passe o mouse num ícone para ver o nome.
 
@@ -181,7 +191,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 - **Aba Receitas**
   - Todas as receitas que fazem o item, a principal primeiro.
   - Cada uma com a grade, uma seta e o resultado com quantos itens ela faz.
-  - Clicar num ingrediente abre ele.
+  - Passar o mouse num ingrediente destaca o quadrado dele; clicar abre o item.
   - Nas receitas de fornalha, passar o mouse no fogo mostra os combustíveis que funcionam.
 
 </td></tr></table>
