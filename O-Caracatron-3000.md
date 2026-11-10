@@ -157,6 +157,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
   - Dimensão e biomas, até seis; o resto fica na tooltip do "E mais X...". Grupos de biomas são marcados com um "*" e mostram os biomas deles ao passar o mouse.
   - Altitude e a faixa mais comum, tentativas por chunk, raridade e tamanho dos veios.
   - Plantas que crescem no chão (plantações, arbustos e as bagas do Cobblemon) mostram o modelo de cada estágio de crescimento no topo.
+  - Passar o mouse num estágio de crescimento mostra o modelo dele maior.
   - Itens que um bloco dropa (como o Ferro Bruto) mostram o bloco de onde eles saem (Minério de Ferro).
   - Os bosques de bagas e quantos Pokémon dropam o item; clicar nessa linha abre a página Drops pesquisando aquele item.
 

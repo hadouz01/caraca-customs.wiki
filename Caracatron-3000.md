@@ -157,6 +157,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
   - Dimension and biomes, up to six; the rest are in the tooltip of "And X more...". Biome groups are marked with a "*" and list their biomes when hovered.
   - Altitude with the most common range, tries per chunk, rarity and vein size.
   - Plants growing on the ground (crops, bushes and Cobblemon's berries) show the model of each growth stage at the top.
+  - Hovering a growth stage shows its model bigger.
   - Items dropped by a block (like Raw Iron) show the block they drop from (Iron Ore).
   - Berry groves, and how many Pokémon drop the item; clicking that line opens the Drops page searching it.
 
