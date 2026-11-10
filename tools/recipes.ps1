@@ -118,6 +118,7 @@ foreach ($lang in 'en', 'pt') {
         'caraca'  = (Grid "$recipes\caraca_ball.json" $lang)
         'mix'     = (Grid "$recipes\mixing\saffron_ball_from_citrine_ball.json" $lang)
         'unmix'   = (Grid "$recipes\mixing\citrine_ball_from_saffron_ball.json" $lang)
+        'cornerfill' = (Grid (Join-Path $scratch 'corner_fill_example.json') $lang)
     }
     foreach ($key in $examples.Keys) {
         [System.IO.File]::WriteAllText((Join-Path $scratch "grid_${lang}_$key.html"), $examples[$key], $utf8)
