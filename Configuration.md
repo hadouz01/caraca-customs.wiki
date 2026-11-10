@@ -91,7 +91,7 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
 
 - **`globalHoeFortuneChance`** (Berry Yield per Fortune Level Bonus Chance, `0.57`): from 0 to 1, the chance of 2 extra berries for each Fortune level of the hoe used to harvest.
   - In the example: `0.57`, so a Fortune III hoe tries three times, at 57% each, to add 2 berries (up to 6 more).
-- **`defaultBerryConfig`** (Global Berry Config): the yield (`minYield` / `maxYield`, from 1 to 6 berries, doubled by Rich Mulch) and the growth time (`minGrowthTime` / `maxGrowthTime`, in minutes) of every berry without its own settings.
+- **`defaultBerryConfig`** (Global Berry Config): the yield (`minYield` / `maxYield`, from 1 to 6 berries, doubled by Rich Mulch) and the growth time of each stage (`minGrowthTime` / `maxGrowthTime`, in minutes with decimals: the min from 0.05, 3 seconds, the max from 0.10, both up to 300) of every berry without its own settings.
   - In the example: every berry gives 1 to 6 berries and takes 1 to 5 minutes per growth stage.
 - **`berryOverrides`** (Specific Berries): the same settings for a single berry, by its id. A `0` uses the global value.
   - In the example: Oran Berry trees always give 3 to 6 berries, and keep the global growth time.

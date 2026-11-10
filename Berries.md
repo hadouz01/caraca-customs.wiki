@@ -3,7 +3,7 @@
 Every Cobblemon berry can be configured on its own, and any value left at `0` uses the global default.
 
 - **Yield:** a minimum and maximum amount of berries per harvest (up to 6), also used by trees that spawn naturally.
-- **Growth time:** a minimum and maximum time in minutes for each growth stage, rolled randomly per stage. After a long stage the next one is kept shorter.
+- **Growth time:** a minimum and maximum time in minutes for each growth stage, rolled randomly per stage, with decimals: from 0.05 (3 seconds) to 300 minutes for the minimum, and from 0.10 (6 seconds) to 300 for the maximum. After a long stage the next one is kept shorter, and the tree grows right when the stage ends.
 - **Fortune hoes:** each Fortune level has a configurable chance (57% by default) to give 2 extra berries. A Fortune III hoe can add up to 6 berries, so a harvest without mulch can reach 12.
 
 ## Mulch

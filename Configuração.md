@@ -91,7 +91,7 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
 
 - **`globalHoeFortuneChance`** (Chance Bônus de Rendimento de Fruta por Nível de Fortuna, `0.57`): de 0 a 1, a chance de 2 bagas a mais para cada nível de Fortuna da enxada usada na colheita.
   - No exemplo: `0.57`, então uma enxada com Fortuna III tenta três vezes, com 57% cada, adicionar 2 bagas (até 6 a mais).
-- **`defaultBerryConfig`** (Configuração Global das Bagas): o rendimento (`minYield` / `maxYield`, de 1 a 6 bagas, dobrado pelo Adubo Fértil) e o tempo de crescimento (`minGrowthTime` / `maxGrowthTime`, em minutos) de toda baga sem configuração própria.
+- **`defaultBerryConfig`** (Configuração Global das Bagas): o rendimento (`minYield` / `maxYield`, de 1 a 6 bagas, dobrado pelo Adubo Fértil) e o tempo de crescimento de cada estágio (`minGrowthTime` / `maxGrowthTime`, em minutos com decimais: o mínimo a partir de 0.05, 3 segundos, o máximo a partir de 0.10, os dois até 300) de toda baga sem configuração própria.
   - No exemplo: toda baga dá de 1 a 6 bagas e leva de 1 a 5 minutos em cada estágio de crescimento.
 - **`berryOverrides`** (Bagas Específicas): as mesmas opções para uma baga só, pelo id dela. Um `0` usa o valor global.
   - No exemplo: as árvores de Baga Oran sempre dão de 3 a 6 bagas e mantêm o tempo de crescimento global.
