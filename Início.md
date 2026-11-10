@@ -4,7 +4,7 @@ O Caraca Customs é um add-on Fabric para o **Cobblemon** 1.8.4 no Minecraft 1.2
 
 ## Mecânicas
 
-- **[Pokébolas](Pokébolas):** 58 bolas focadas em tipos, a Caraca Bola, receitas, mistura de cores e baús.
+- **[Pokébolas](Pokébolas):** 58 pokébolas focadas em tipos, a Caraca Bola, receitas, mistura de cores e baús.
 - **[Bagas](Bagas):** rendimento, tempo de crescimento, enxadas com Fortuna e adubo.
 - **[Tiers de Jogador](Tiers-de-Jogador):** limite de nível, limite de spawn, níveis de spawn e tiers compartilhados.
 - **[Exp. Share para Todos](Exp-Share-para-Todos):** experiência para o time inteiro.
