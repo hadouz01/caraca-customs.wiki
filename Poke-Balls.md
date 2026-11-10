@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Pokébolas)
+
 Every elemental ball comes in four versions: **Regular**, **Ultra**, **Ancient** and **Ancient Ultra**. Each one is stronger against its own Pokémon types.
 
 | Ball | Strong against |

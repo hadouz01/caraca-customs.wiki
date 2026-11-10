@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Velocidade-ao-Seguir)
+
 Sent out party Pokémon follow their owner at a size-based distance with a speed boost: slow species walk as fast as an average Pokémon, and anyone falling behind runs faster the further back it is, keeping up even with a sprinting player instead of teleporting.
 
 | Size | Height | Follow distance |

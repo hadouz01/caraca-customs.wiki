@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Início)
+
 Caraca Customs is a Fabric add-on for **Cobblemon** 1.8.4 on Minecraft 1.21.1. It works in singleplayer and on dedicated servers, and every mechanic can be turned on or off and tuned in-game (Mod Menu) or through a single JSON file.
 
 ## Mechanics

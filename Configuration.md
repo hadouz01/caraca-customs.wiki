@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Configuração)
+
 Everything lives in `config/caraca_customs/server_config.json`, and can also be edited through **Mod Menu** (with Cloth Config installed).
 
 ## Mechanic toggles

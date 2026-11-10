@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Bagas)
+
 Every Cobblemon berry can be configured on its own, and any value left at `0` uses the global default.
 
 - **Yield:** a minimum and maximum amount of berries per harvest (up to 6), also used by trees that spawn naturally.

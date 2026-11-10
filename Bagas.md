@@ -1,0 +1,31 @@
+[English](Berries) | **Português (Brasil)**
+
+Cada baga do Cobblemon pode ser configurada separadamente, e qualquer valor deixado em `0` usa o padrão global.
+
+- **Rendimento:** uma quantidade mínima e máxima de bagas por colheita (até 6), usada também pelas árvores que nascem sozinhas no mundo.
+- **Tempo de crescimento:** um tempo mínimo e máximo, em minutos, para cada estágio de crescimento, sorteado a cada estágio. Depois de um estágio longo, o próximo fica mais curto.
+- **Enxadas com Fortuna:** cada nível de Fortuna tem uma chance configurável (57% por padrão) de dar uma baga a mais.
+
+## Adubo
+
+| Adubo | Efeito |
+|---|---|
+| Adubo Nutritivo | Cada estágio de crescimento fica 3× mais rápido |
+| Adubo Fértil | +3 bagas por colheita (até 6) |
+| Qualquer adubo | Dura 4 colheitas e depois acaba |
+
+## Exemplo
+
+```json
+{
+  "globalHoeFortuneChance": 0.57,
+  "defaultBerryConfig": { "minYield": 1, "maxYield": 6, "minGrowthTime": 1, "maxGrowthTime": 5 },
+  "berryOverrides": {
+    "cobblemon:oran_berry": { "minYield": 3, "maxYield": 6, "minGrowthTime": 0, "maxGrowthTime": 0 }
+  }
+}
+```
+
+Aqui, as árvores de Baga Oran sempre dão de 3 a 6 bagas, mas mantêm o tempo de crescimento padrão.
+
+A opção de debug de crescimento (na categoria Debuggers da configuração) mostra no chat quanto tempo cada estágio da baga vai levar e qual adubo está ativo.

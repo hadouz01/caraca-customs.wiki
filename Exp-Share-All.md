@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Exp-Share-para-Todos)
+
 When one Pokémon in your party earns battle experience, the rest of the party earns some too, as if everyone held an Exp. Share. Only players' Pokémon are affected.
 
 | Division | 100 exp in a party of 4 |

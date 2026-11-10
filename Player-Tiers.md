@@ -1,3 +1,5 @@
+**English** | [Português (Brasil)](Tiers-de-Jogador)
+
 Every different species registered as caught in your Pokédex counts towards your **tier**, and each tier raises the **level cap** of your Pokémon. Traded and gifted Pokémon count too.
 
 | Tier | Species caught | Level cap |
