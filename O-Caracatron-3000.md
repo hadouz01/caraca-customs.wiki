@@ -47,7 +47,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 
 - **Lembrando onde você parou**
   - Ao voltar para o Caracatron, a seleção, a pesquisa e o filtro continuam como estavam.
-  - Ele abre na última página em que foi fechado, com as mesmas pesquisas, o mesmo Pokémon e item selecionados e as mesmas abas.
+  - Por padrão ele abre na última página em que foi fechado. A opção "Gravar Estado ao Fechar" pode fazer ele sempre abrir na primeira página, ou trazer de volta também as pesquisas, o Pokémon e o item selecionados e as abas.
 
 </td></tr></table>
 

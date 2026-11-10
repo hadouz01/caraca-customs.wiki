@@ -143,6 +143,8 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
   - In the example: `cerulean`.
 - **`caracatronScanSpeed`** (Caracatron Scan Speed, `2`): from 1 to 5, how many times faster the Caracatron scans than a Pokédex.
   - In the example: `2`, twice as fast.
+- **`caracatronMemory`** (Remember State When Closed, `PAGE`): what the Caracatron brings back when opened: `NEVER` (its first page), `PAGE` (the page it was closed on) or `PAGE_AND_SEARCH` (also the searches, selected Pokémon and item, and tabs). Each player's own choice, like the screen color.
+  - In the example: left out, so `PAGE`.
 - **`caracatronDisabledPages`** (the Visible Pages drawer of the Caracatron 3000 tab, empty): pages each player turned off, from `caraca`, `drops`, `materials` and `guide`. The Pokédex page can't be turned off, and with `caraca` off the Caracatron opens on the Pokédex. Like the screen color, it's each player's own choice.
   - In the example: `["guide"]`, so the arrows skip the Guide page.
 

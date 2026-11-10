@@ -47,7 +47,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 
 - **Remembering where you were**
   - Coming back to the Caracatron keeps your selection, search and filter.
-  - It opens on the page it was last closed on, with the same searches, selected Pokémon and item, and tabs.
+  - By default it opens on the page it was last closed on. The "Remember State When Closed" option can make it always open on its first page, or also bring back the searches, selected Pokémon and item, and tabs.
 
 </td></tr></table>
 
