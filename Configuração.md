@@ -4,7 +4,7 @@ Tudo fica em `config/caraca_customs/server_config.json` e também pode ser edita
 
 ## Ligar e desligar mecânicas
 
-O topo da página Configuração Globais liga ou desliga cada mecânica sem precisar reiniciar: [Pokébolas Customizadas](Pokébolas) (receitas, baús, receitas do Cobblemon substituídas e aba do criativo), [Mecânicas de Bagas](Bagas), [Limite de Nível por Tier, Limite de Spawn por Tier, Níveis de Spawn por Tier](Tiers-de-Jogador), [Velocidade dos Pokémon ao Seguir](Velocidade-ao-Seguir), [Exp. Share para Todos](Exp-Share-para-Todos) e [Tiers Compartilhados entre Jogadores](Tiers-de-Jogador#tiers-compartilhados). Ligar ou desligar as Pokébolas Customizadas, ou trocar os materiais delas, recarrega os datapacks para as receitas mudarem na hora.
+A aba Mecânicas liga ou desliga cada mecânica sem precisar reiniciar: [Pokébolas Customizadas](Pokébolas) (receitas, baús, receitas do Cobblemon substituídas e aba do criativo), [Mecânicas de Bagas](Bagas), [Limite de Nível por Tier, Limite de Spawn por Tier, Níveis de Spawn por Tier](Tiers-de-Jogador), [Velocidade dos Pokémon ao Seguir](Velocidade-ao-Seguir), [Exp. Share para Todos](Exp-Share-para-Todos) e [Tiers Compartilhados entre Jogadores](Tiers-de-Jogador#tiers-compartilhados). Ligar ou desligar as Pokébolas Customizadas, ou trocar os materiais delas, recarrega os datapacks para as receitas mudarem na hora.
 
 ## Exemplo
 
@@ -12,9 +12,9 @@ O topo da página Configuração Globais liga ou desliga cada mecânica sem prec
 {
   "debugGrowthTick": false,
   "globalHoeFortuneChance": 0.57,
-  "defaultBerryConfig": { "minYield": 1, "maxYield": 6, "minGrowthTime": 1, "maxGrowthTime": 5 },
+  "defaultBerryConfig": { "minYield": 1, "maxYield": 6, "minGrowthTime": 1.0, "maxGrowthTime": 5.0, "fortuneBonus": 2 },
   "berryOverrides": {
-    "cobblemon:oran_berry": { "minYield": 3, "maxYield": 6, "minGrowthTime": 0, "maxGrowthTime": 0 }
+    "cobblemon:oran_berry": { "minYield": 3, "maxYield": 6, "minGrowthTime": 0.0, "maxGrowthTime": 0.0, "fortuneBonus": 3 }
   },
   "defaultRegularPokeBallConfig": { "defaultCaptureRate": 1.0, "boostedCaptureRate": 1.5 },
   "defaultUltraPokeBallConfig": { "defaultCaptureRate": 3.35, "boostedCaptureRate": 6.7 },
@@ -89,13 +89,13 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
 
 ### Bagas
 
-- **`globalHoeFortuneChance`** (Chance Bônus de Rendimento de Fruta por Nível de Fortuna, `0.57`): de 0 a 1, a chance de 2 bagas a mais para cada nível de Fortuna da enxada usada na colheita.
-  - No exemplo: `0.57`, então uma enxada com Fortuna III tenta três vezes, com 57% cada, adicionar 2 bagas (até 6 a mais).
-- **`defaultBerryConfig`** (Configuração Global das Bagas): o rendimento (`minYield` / `maxYield`, de 1 a 6 bagas, dobrado pelo Adubo Fértil) e o tempo de crescimento de cada estágio (`minGrowthTime` / `maxGrowthTime`, em minutos com decimais: o mínimo a partir de 0.05, 3 segundos, o máximo a partir de 0.10, os dois até 300) de toda baga sem configuração própria.
+- **`globalHoeFortuneChance`** (Chance Bônus de Rendimento de Fruta por Nível de Fortuna, `0.57`): de 0 a 1, a chance, para cada nível de Fortuna da enxada usada na colheita, de bagas a mais (tantas quanto o Bônus de Quantidade da Fortuna).
+  - No exemplo: `0.57`, então uma enxada com Fortuna III tenta três vezes, com 57% cada, adicionar o bônus (até 6 bagas a mais com o padrão 2).
+- **`defaultBerryConfig`** (Configuração Global das Bagas): o rendimento (`minYield` / `maxYield`, de 1 a 6 bagas, dobrado pelo Adubo Fértil) e o tempo de crescimento de cada estágio (`minGrowthTime` / `maxGrowthTime`, em minutos com decimais: o mínimo a partir de 0.05, 3 segundos, o máximo a partir de 0.10, os dois até 300), e as bagas a mais que cada acerto da Fortuna dá (`fortuneBonus`, de 1 a 6, 2 por padrão; 0 em `berryOverrides` usa este) de toda baga sem configuração própria.
   - No exemplo: toda baga dá de 1 a 6 bagas e leva de 1 a 5 minutos em cada estágio de crescimento.
 - **`berryOverrides`** (Bagas Específicas): as mesmas opções para uma baga só, pelo id dela. Um `0` usa o valor global.
-  - No exemplo: as árvores de Baga Oran sempre dão de 3 a 6 bagas e mantêm o tempo de crescimento global.
-- **`debugGrowthTick`** (Debuggers, `false`): mostra no chat quanto tempo cada estágio da baga vai levar e qual adubo está ativo.
+  - No exemplo: as árvores de Baga Oran sempre dão de 3 a 6 bagas e 3 bagas a mais por acerto da Fortuna, e mantêm o tempo de crescimento global.
+- **`debugGrowthTick`** (aba Bagas, `false`): mostra no chat quanto tempo cada estágio da baga vai levar e qual adubo está ativo.
   - No exemplo: `false`, sem mensagens.
 
 ### Tiers
@@ -128,7 +128,7 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
 
 ### Exp. Share para Todos
 
-- **`defaultExpShareConfig`** (Exp. Share para Todos, na aba Progressão):
+- **`defaultExpShareConfig`** (gaveta Exp. Share para Todos, na aba Progressão):
   - **`expDivisionMethod`** (Divisão de EXP): `MULTIPLIED` (Multiplicada) copia a experiência para o resto do time, `SHARED` (Dividida) reparte.
   - **`expShareMethod`** (Método de Divisão): só para a `SHARED`. `EQUALLY` (Igualitário) dá a mesma parte para todos, `BALANCED` (Equilibrado) deixa metade para o Pokémon que lutou.
   - **`expShareMultiplier`** (Multiplicador de EXP): de 0 a 1, só para a `MULTIPLIED`, a parte que cada outro membro recebe.
@@ -141,7 +141,7 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
   - No exemplo: `cerulean`.
 - **`caracatronScanSpeed`** (Velocidade de Scan do Caracatron, `2`): de 1 a 5, quantas vezes mais rápido o Caracatron escaneia do que uma Pokédex.
   - No exemplo: `2`, duas vezes mais rápido.
-- **`caracatronDisabledPages`** (opções Página Caracatron, Drops, Materiais e Guia, vazia): as páginas que cada jogador desligou, entre `caraca`, `drops`, `materials` e `guide`. A página Pokédex não pode ser desligada, e com `caraca` desligada o Caracatron abre na Pokédex. Como a cor da tela, é uma escolha de cada jogador.
+- **`caracatronDisabledPages`** (gaveta Páginas Visíveis da aba Caracatron 3000, vazia): as páginas que cada jogador desligou, entre `caraca`, `drops`, `materials` e `guide`. A página Pokédex não pode ser desligada, e com `caraca` desligada o Caracatron abre na Pokédex. Como a cor da tela, é uma escolha de cada jogador.
   - No exemplo: `["guide"]`, então as setas pulam a página Guia.
 
 ## Servidores e comandos

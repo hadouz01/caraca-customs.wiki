@@ -4,7 +4,7 @@ Everything lives in `config/caraca_customs/server_config.json`, and can also be 
 
 ## Mechanic toggles
 
-The top of the Global Configs page turns each mechanic on or off without restarting: custom [Poké Balls](Poke-Balls) (recipes, chest loot, native recipe replacements and creative tab), [berry mechanics](Berries), [level cap, spawn cap, tier spawn levels](Player-Tiers), [Pokémon follow speed](Following-Pokemon), [Exp. Share All](Exp-Share-All) and [player-shared tiering](Player-Tiers#shared-tiers). Turning the custom Poké Balls on or off, or changing their materials, reloads the datapacks so recipes update right away.
+The Mechanics tab turns each mechanic on or off without restarting: custom [Poké Balls](Poke-Balls) (recipes, chest loot, native recipe replacements and creative tab), [berry mechanics](Berries), [level cap, spawn cap, tier spawn levels](Player-Tiers), [Pokémon follow speed](Following-Pokemon), [Exp. Share All](Exp-Share-All) and [player-shared tiering](Player-Tiers#shared-tiers). Turning the custom Poké Balls on or off, or changing their materials, reloads the datapacks so recipes update right away.
 
 ## Example
 
@@ -12,9 +12,9 @@ The top of the Global Configs page turns each mechanic on or off without restart
 {
   "debugGrowthTick": false,
   "globalHoeFortuneChance": 0.57,
-  "defaultBerryConfig": { "minYield": 1, "maxYield": 6, "minGrowthTime": 1, "maxGrowthTime": 5 },
+  "defaultBerryConfig": { "minYield": 1, "maxYield": 6, "minGrowthTime": 1.0, "maxGrowthTime": 5.0, "fortuneBonus": 2 },
   "berryOverrides": {
-    "cobblemon:oran_berry": { "minYield": 3, "maxYield": 6, "minGrowthTime": 0, "maxGrowthTime": 0 }
+    "cobblemon:oran_berry": { "minYield": 3, "maxYield": 6, "minGrowthTime": 0.0, "maxGrowthTime": 0.0, "fortuneBonus": 3 }
   },
   "defaultRegularPokeBallConfig": { "defaultCaptureRate": 1.0, "boostedCaptureRate": 1.5 },
   "defaultUltraPokeBallConfig": { "defaultCaptureRate": 3.35, "boostedCaptureRate": 6.7 },
@@ -89,13 +89,13 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
 
 ### Berries
 
-- **`globalHoeFortuneChance`** (Berry Yield per Fortune Level Bonus Chance, `0.57`): from 0 to 1, the chance of 2 extra berries for each Fortune level of the hoe used to harvest.
-  - In the example: `0.57`, so a Fortune III hoe tries three times, at 57% each, to add 2 berries (up to 6 more).
-- **`defaultBerryConfig`** (Global Berry Config): the yield (`minYield` / `maxYield`, from 1 to 6 berries, doubled by Rich Mulch) and the growth time of each stage (`minGrowthTime` / `maxGrowthTime`, in minutes with decimals: the min from 0.05, 3 seconds, the max from 0.10, both up to 300) of every berry without its own settings.
+- **`globalHoeFortuneChance`** (Berry Yield per Fortune Level Bonus Chance, `0.57`): from 0 to 1, the chance, for each Fortune level of the hoe used to harvest, of extra berries (as many as the Fortune Quantity Bonus).
+  - In the example: `0.57`, so a Fortune III hoe tries three times, at 57% each, to add the bonus (up to 6 more berries with the default 2).
+- **`defaultBerryConfig`** (Global Berry Config): the yield (`minYield` / `maxYield`, from 1 to 6 berries, doubled by Rich Mulch) and the growth time of each stage (`minGrowthTime` / `maxGrowthTime`, in minutes with decimals: the min from 0.05, 3 seconds, the max from 0.10, both up to 300), and the extra berries each successful Fortune roll gives (`fortuneBonus`, 1 to 6, 2 by default; 0 in `berryOverrides` uses this one) of every berry without its own settings.
   - In the example: every berry gives 1 to 6 berries and takes 1 to 5 minutes per growth stage.
 - **`berryOverrides`** (Specific Berries): the same settings for a single berry, by its id. A `0` uses the global value.
-  - In the example: Oran Berry trees always give 3 to 6 berries, and keep the global growth time.
-- **`debugGrowthTick`** (Debuggers, `false`): shows in chat how long each berry stage will take and which mulch is active.
+  - In the example: Oran Berry trees always give 3 to 6 berries and 3 extra berries per Fortune roll, and keep the global growth time.
+- **`debugGrowthTick`** (Berries tab, `false`): shows in chat how long each berry stage will take and which mulch is active.
   - In the example: `false`, no messages.
 
 ### Tiers
@@ -128,7 +128,7 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
 
 ### Exp. Share All
 
-- **`defaultExpShareConfig`** (Exp. Share All, in the Progression tab):
+- **`defaultExpShareConfig`** (Exp. Share All drawer, in the Progression tab):
   - **`expDivisionMethod`** (EXP Division): `MULTIPLIED` copies the experience to the rest of the party, `SHARED` splits it.
   - **`expShareMethod`** (Share Method): only for `SHARED`. `EQUALLY` gives everyone the same slice, `BALANCED` keeps half for the Pokémon that fought.
   - **`expShareMultiplier`** (EXP Multiplier): from 0 to 1, only for `MULTIPLIED`, the share every other member gets.
@@ -141,7 +141,7 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
   - In the example: `cerulean`.
 - **`caracatronScanSpeed`** (Caracatron Scan Speed, `2`): from 1 to 5, how many times faster the Caracatron scans than a Pokédex.
   - In the example: `2`, twice as fast.
-- **`caracatronDisabledPages`** (Caracatron, Drops, Materials and Guide Page toggles, empty): pages each player turned off, from `caraca`, `drops`, `materials` and `guide`. The Pokédex page can't be turned off, and with `caraca` off the Caracatron opens on the Pokédex. Like the screen color, it's each player's own choice.
+- **`caracatronDisabledPages`** (the Visible Pages drawer of the Caracatron 3000 tab, empty): pages each player turned off, from `caraca`, `drops`, `materials` and `guide`. The Pokédex page can't be turned off, and with `caraca` off the Caracatron opens on the Pokédex. Like the screen color, it's each player's own choice.
   - In the example: `["guide"]`, so the arrows skip the Guide page.
 
 ## Servers and commands
