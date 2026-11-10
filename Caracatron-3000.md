@@ -148,6 +148,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 
 - **Search**
   - Any block or item, from any mod, by name or id (two letters or more).
+  - Berries that grow naturally always come first.
   - Each line's label (dimension, altitude, structure...) is bold and colored to stand out.
 
 </td></tr></table>
@@ -161,6 +162,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
   - Hovering a growth stage shows its model bigger.
   - Items dropped by a block (like Raw Iron) show the block they drop from (Iron Ore).
   - Berry groves, and how many Pokémon drop the item; clicking that line opens the Drops page searching it.
+  - Berries that only come from mutations show the icons of the two berries to plant side by side; hover an icon for its name.
 
 </td></tr></table>
 
@@ -198,7 +200,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
 - **Picking a color**
   - In the select at the top center of every page, by scrolling the mouse wheel over it, or in Mod Menu.
   - It's a personal option, kept by each player even on servers.
-  - The small lock next to the page name keeps the mouse wheel from changing the color. Click it to lock or unlock.
+  - The small lock left of the page name keeps the mouse wheel from changing the color. Click it to lock or unlock; it stays as you left it.
 
 </td></tr></table>
 

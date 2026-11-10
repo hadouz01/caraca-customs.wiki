@@ -148,6 +148,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 
 - **Pesquisa**
   - Qualquer bloco ou item, de qualquer mod, pelo nome ou pelo id (a partir de duas letras).
+  - As bagas que nascem naturalmente sempre aparecem primeiro.
   - O nome de cada informação (dimensão, altitude, estrutura...) fica em negrito e colorido para se destacar.
 
 </td></tr></table>
@@ -161,6 +162,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
   - Passar o mouse num estágio de crescimento mostra o modelo dele maior.
   - Itens que um bloco dropa (como o Ferro Bruto) mostram o bloco de onde eles saem (Minério de Ferro).
   - Os bosques de bagas e quantos Pokémon dropam o item; clicar nessa linha abre a página Drops pesquisando aquele item.
+  - Bagas que só vêm de mutação mostram os ícones das duas bagas para plantar lado a lado; passe o mouse num ícone para ver o nome.
 
 </td></tr></table>
 
@@ -198,7 +200,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
 - **Escolhendo a cor**
   - No seletor no meio do topo de todas as páginas, girando a roda do mouse em cima dele, ou no Mod Menu.
   - É uma opção pessoal, que cada jogador mantém mesmo em servidores.
-  - O cadeadinho ao lado do nome da página impede a roda do mouse de trocar a cor. Clique nele para travar ou destravar.
+  - O cadeadinho à esquerda do nome da página impede a roda do mouse de trocar a cor. Clique nele para travar ou destravar; ele fica como você deixou.
 
 </td></tr></table>
 
