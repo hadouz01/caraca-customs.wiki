@@ -95,6 +95,8 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
   - In the example: every berry gives 1 to 6 berries and takes 1 to 5 minutes per growth stage.
 - **`berryOverrides`** (Specific Berries): the same settings for a single berry, by its id. A `0` uses the global value.
   - In the example: Oran Berry trees always give 3 to 6 berries and 3 extra berries per Fortune roll, and keep the global growth time.
+- **`tramplingProtection`** (Trampling Protection, `NEVER`): when players jumping on farmland don't break the plant on it: `NEVER`, `ALWAYS` or `BOOTS` (Feather Falling, leather or netherite boots).
+  - In the example: left out, so `NEVER`, like vanilla.
 - **`debugGrowthTick`** (Berries tab, `false`): shows in chat how long each berry stage will take and which mulch is active.
   - In the example: `false`, no messages.
 
@@ -144,9 +146,14 @@ The real file lists all 16 spawn groups; only two are shown here. Every option i
 - **`caracatronDisabledPages`** (the Visible Pages drawer of the Caracatron 3000 tab, empty): pages each player turned off, from `caraca`, `drops`, `materials` and `guide`. The Pokédex page can't be turned off, and with `caraca` off the Caracatron opens on the Pokédex. Like the screen color, it's each player's own choice.
   - In the example: `["guide"]`, so the arrows skip the Guide page.
 
+## Other mods doing the same
+
+If another installed mod already does Exp. Share All (Cobblemon Exp All, Exp. All), the level cap (Cobblemon Level Cap, CobbleRegions, Ultimate Cobblemon Progression), the spawn cap (Ultimate Cobblemon Progression) or the trampling protection (Trample No More, No Feather Trample, No Crop Trample, NoCropTrample, Trampleless, SafeTrample, Secure Crops, Disable Crop Trampling, Will's Farming Tweaks), that mechanic is turned off on startup, and the title screen says so, listing the mods. It can be turned back on in Mod Menu.
+
 ## Servers and commands
 
 - **Servers:** the server's config is sent to every player who joins, so tooltips and the catch rate HUD match the server. The Caracatron's screen color stays a personal choice of each player.
+- **Ctrl + Shift + X** (with Mod Menu and Cloth Config): opens these settings in game, on the title screen or on the pause menu. The X can be changed in Controls.
 - **`/caraca reload`** (operators only): applies config changes without restarting and sends them to everyone online.
 - **`/caraca tier [player]`:** shows the tier progress.
 - **`/caraca sharedex rebuild`** (operators only): adds every player's older captures to the shared world Pokédex.

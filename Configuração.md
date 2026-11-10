@@ -95,6 +95,8 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
   - No exemplo: toda baga dá de 1 a 6 bagas e leva de 1 a 5 minutos em cada estágio de crescimento.
 - **`berryOverrides`** (Bagas Específicas): as mesmas opções para uma baga só, pelo id dela. Um `0` usa o valor global.
   - No exemplo: as árvores de Baga Oran sempre dão de 3 a 6 bagas e 3 bagas a mais por acerto da Fortuna, e mantêm o tempo de crescimento global.
+- **`tramplingProtection`** (Proteção contra Pisoteio, `NEVER`): quando pular na terra arada não quebra a planta em cima: `NEVER` (nunca), `ALWAYS` (sempre) ou `BOOTS` (Botas com Peso-Pena, Botas de Couro ou de Netherita).
+  - No exemplo: não aparece, então fica `NEVER`, como no vanilla.
 - **`debugGrowthTick`** (aba Bagas, `false`): mostra no chat quanto tempo cada estágio da baga vai levar e qual adubo está ativo.
   - No exemplo: `false`, sem mensagens.
 
@@ -144,9 +146,14 @@ O arquivo de verdade lista os 16 grupos de spawn; aqui aparecem só dois. Cada o
 - **`caracatronDisabledPages`** (gaveta Páginas Visíveis da aba Caracatron 3000, vazia): as páginas que cada jogador desligou, entre `caraca`, `drops`, `materials` e `guide`. A página Pokédex não pode ser desligada, e com `caraca` desligada o Caracatron abre na Pokédex. Como a cor da tela, é uma escolha de cada jogador.
   - No exemplo: `["guide"]`, então as setas pulam a página Guia.
 
+## Outros mods que fazem o mesmo
+
+Se outro mod instalado já faz o Exp. Share para Todos (Cobblemon Exp All, Exp. All), o limite de nível (Cobblemon Level Cap, CobbleRegions, Ultimate Cobblemon Progression), o limite de spawn (Ultimate Cobblemon Progression) ou a proteção contra pisoteio (Trample No More, No Feather Trample, No Crop Trample, NoCropTrample, Trampleless, SafeTrample, Secure Crops, Disable Crop Trampling, Will's Farming Tweaks), essa mecânica é desligada ao abrir o jogo, e a tela inicial avisa, listando os mods. Dá para ligar de novo no Mod Menu.
+
 ## Servidores e comandos
 
 - **Servidores:** a configuração do servidor é enviada para cada jogador que entra, então as tooltips e o HUD do Catch Rate Display batem com o servidor. A cor da tela do Caracatron continua sendo uma escolha de cada jogador.
+- **Ctrl + Shift + X** (com Mod Menu e Cloth Config): abre estas configurações no jogo, na tela inicial ou no menu de pausa. O X pode ser trocado em Controles.
 - **`/caraca reload`** (só operadores): aplica as mudanças na configuração sem reiniciar e envia para todos que estão online.
 - **`/caraca tier [jogador]`:** mostra o progresso do tier.
 - **`/caraca sharedex rebuild`** (só operadores): adiciona as capturas antigas de todos os jogadores na Pokédex compartilhada do mundo.

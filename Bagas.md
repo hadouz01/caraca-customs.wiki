@@ -5,6 +5,7 @@ Cada baga do Cobblemon pode ser configurada separadamente, e qualquer valor deix
 - **Rendimento:** uma quantidade mínima e máxima de bagas por colheita (até 6), usada também pelas árvores que nascem sozinhas no mundo.
 - **Tempo de crescimento:** um tempo mínimo e máximo, em minutos, para cada estágio de crescimento, sorteado a cada estágio, com decimais: de 0.05 (3 segundos) a 300 minutos para o mínimo, e de 0.10 (6 segundos) a 300 para o máximo. Depois de um estágio longo, o próximo fica mais curto, e a árvore cresce assim que o estágio termina.
 - **Enxadas com Fortuna:** cada nível de Fortuna tem uma chance configurável (57% por padrão) de dar bagas a mais, 2 por padrão (Bônus de Quantidade da Fortuna, de 1 a 6, também por baga). Com o padrão, uma enxada com Fortuna III pode adicionar até 6 bagas, então uma colheita sem adubo pode chegar a 12.
+- **Proteção contra pisoteio:** pular ou cair na terra arada pode deixar de quebrar a plantação ou a árvore de baga em cima: Nunca (padrão, como no vanilla), Sempre, ou só usando Botas com Peso-Pena, Botas de Couro ou de Netherita. Mobs continuam pisoteando.
 
 ## Adubo
 

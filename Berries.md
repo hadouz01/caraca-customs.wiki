@@ -5,6 +5,7 @@ Every Cobblemon berry can be configured on its own, and any value left at `0` us
 - **Yield:** a minimum and maximum amount of berries per harvest (up to 6), also used by trees that spawn naturally.
 - **Growth time:** a minimum and maximum time in minutes for each growth stage, rolled randomly per stage, with decimals: from 0.05 (3 seconds) to 300 minutes for the minimum, and from 0.10 (6 seconds) to 300 for the maximum. After a long stage the next one is kept shorter, and the tree grows right when the stage ends.
 - **Fortune hoes:** each Fortune level has a configurable chance (57% by default) to give extra berries, 2 by default (Fortune Quantity Bonus, from 1 to 6, also per berry). With the default, a Fortune III hoe can add up to 6 berries, so a harvest without mulch can reach 12.
+- **Trampling protection:** jumping or falling on farmland can be set to never break the crop or berry tree on it: Never (default, like vanilla), Always, or only while wearing Feather Falling, leather or netherite boots. Mobs still trample farmland.
 
 ## Mulch
 
