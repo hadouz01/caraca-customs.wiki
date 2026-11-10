@@ -161,6 +161,7 @@ A handheld device (in Cobblemon's utility tab) that opens a Pokédex-style scree
   - Plants growing on the ground (crops, bushes and Cobblemon's berries) show the model of each growth stage at the top.
   - Hovering a growth stage shows its model bigger.
   - Items dropped by a block (like Raw Iron) show the block they drop from (Iron Ore).
+  - Items picked from grown plants with a right click (apricorns, berries, Galarica Nuts, sweet berries, glow berries) show the grown plant, how many a harvest gives and how often. With RightClickHarvest installed, crops, cocoa and nether wart show up too, minus the seed it replants.
   - Berry groves, and how many Pokémon drop the item; clicking that line opens the Drops page searching it.
   - Berries that only come from mutations show the icons of the two berries to plant side by side; hover an icon for its name.
 

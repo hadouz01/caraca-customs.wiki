@@ -161,6 +161,7 @@ Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela par
   - Plantas que crescem no chão (plantações, arbustos e as bagas do Cobblemon) mostram o modelo de cada estágio de crescimento no topo.
   - Passar o mouse num estágio de crescimento mostra o modelo dele maior.
   - Itens que um bloco dropa (como o Ferro Bruto) mostram o bloco de onde eles saem (Minério de Ferro).
+  - Itens colhidos de plantas crescidas com o botão direito (bolotas, bagas, Nozes Galarica, sweet berries, glow berries) mostram a planta crescida, quantos itens uma colheita dá e com que chance. Com o RightClickHarvest instalado, plantações, cacau e fungo do Nether também aparecem, sem a semente que ele replanta.
   - Os bosques de bagas e quantos Pokémon dropam o item; clicar nessa linha abre a página Drops pesquisando aquele item.
   - Bagas que só vêm de mutação mostram os ícones das duas bagas para plantar lado a lado; passe o mouse num ícone para ver o nome.
 
