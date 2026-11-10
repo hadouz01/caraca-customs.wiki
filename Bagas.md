@@ -4,15 +4,19 @@ Cada baga do Cobblemon pode ser configurada separadamente, e qualquer valor deix
 
 - **Rendimento:** uma quantidade mínima e máxima de bagas por colheita (até 6), usada também pelas árvores que nascem sozinhas no mundo.
 - **Tempo de crescimento:** um tempo mínimo e máximo, em minutos, para cada estágio de crescimento, sorteado a cada estágio. Depois de um estágio longo, o próximo fica mais curto.
-- **Enxadas com Fortuna:** cada nível de Fortuna tem uma chance configurável (57% por padrão) de dar uma baga a mais.
+- **Enxadas com Fortuna:** cada nível de Fortuna tem uma chance configurável (57% por padrão) de dar 2 bagas a mais. Uma enxada com Fortuna III pode adicionar até 6 bagas, então uma colheita sem adubo pode chegar a 12.
 
 ## Adubo
 
 | Adubo | Efeito |
 |---|---|
 | <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/growth_mulch.png" width="24" height="24" title="Adubo Nutritivo" alt="Adubo Nutritivo"> Adubo Nutritivo | Cada estágio de crescimento fica 3× mais rápido |
-| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/rich_mulch.png" width="24" height="24" title="Adubo Fértil" alt="Adubo Fértil"> Adubo Fértil | +3 bagas por colheita (até 6) |
+| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/rich_mulch.png" width="24" height="24" title="Adubo Fértil" alt="Adubo Fértil"> Adubo Fértil | Dobra o rendimento, de 3 até 12 bagas por colheita |
 | Qualquer adubo | Dura 4 colheitas e depois acaba |
+
+Com Adubo Fértil e uma enxada com Fortuna III, uma colheita com muita sorte dá 18 bagas (12 da árvore e 6 da Fortuna).
+
+O modelo de cada árvore só tem espaço para mostrar de 4 a 10 bagas, dependendo da baga, então a árvore pode mostrar menos bagas do que dá. A colheita sempre dá a quantidade completa.
 
 ## Exemplo
 
