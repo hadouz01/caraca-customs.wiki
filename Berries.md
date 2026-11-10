@@ -10,8 +10,8 @@ Every Cobblemon berry can be configured on its own, and any value left at `0` us
 
 | Mulch | Effect |
 |---|---|
-| Growth Mulch | Every growth stage is 3× faster |
-| Rich Mulch | +3 berries per harvest (up to 6) |
+| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/growth_mulch.png" width="24" height="24" title="Growth Mulch" alt="Growth Mulch"> Growth Mulch | Every growth stage is 3× faster |
+| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/rich_mulch.png" width="24" height="24" title="Rich Mulch" alt="Rich Mulch"> Rich Mulch | +3 berries per harvest (up to 6) |
 | Any mulch | Lasts 4 harvests, then it's used up |
 
 ## Example
@@ -26,6 +26,6 @@ Every Cobblemon berry can be configured on its own, and any value left at `0` us
 }
 ```
 
-Here, Oran trees always give 3 to 6 berries but keep the default growth time.
+Here, <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/oran_berry.png" width="24" height="24" title="Oran Berry" alt="Oran Berry"> Oran trees always give 3 to 6 berries but keep the default growth time.
 
 The **growth debugger** (in the config's Debuggers category) shows in chat how long each berry stage will take and which mulch is active.

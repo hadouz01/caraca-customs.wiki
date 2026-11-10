@@ -10,8 +10,8 @@ Cada baga do Cobblemon pode ser configurada separadamente, e qualquer valor deix
 
 | Adubo | Efeito |
 |---|---|
-| Adubo Nutritivo | Cada estágio de crescimento fica 3× mais rápido |
-| Adubo Fértil | +3 bagas por colheita (até 6) |
+| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/growth_mulch.png" width="24" height="24" title="Adubo Nutritivo" alt="Adubo Nutritivo"> Adubo Nutritivo | Cada estágio de crescimento fica 3× mais rápido |
+| <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/rich_mulch.png" width="24" height="24" title="Adubo Fértil" alt="Adubo Fértil"> Adubo Fértil | +3 bagas por colheita (até 6) |
 | Qualquer adubo | Dura 4 colheitas e depois acaba |
 
 ## Exemplo
@@ -26,6 +26,6 @@ Cada baga do Cobblemon pode ser configurada separadamente, e qualquer valor deix
 }
 ```
 
-Aqui, as árvores de Baga Oran sempre dão de 3 a 6 bagas, mas mantêm o tempo de crescimento padrão.
+Aqui, as árvores de <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/oran_berry.png" width="24" height="24" title="Baga Oran" alt="Baga Oran"> Baga Oran sempre dão de 3 a 6 bagas, mas mantêm o tempo de crescimento padrão.
 
 A opção de debug de crescimento (na categoria Debuggers da configuração) mostra no chat quanto tempo cada estágio da baga vai levar e qual adubo está ativo.

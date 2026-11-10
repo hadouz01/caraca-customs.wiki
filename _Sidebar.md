@@ -1,6 +1,7 @@
 **[Home (EN-US)](Home)**
 
 - [Poké Balls](Poke-Balls)
+- [Ball Recipes](Ball-Recipes)
 - [Berries](Berries)
 - [Player Tiers](Player-Tiers)
 - [Exp. Share All](Exp-Share-All)
@@ -11,6 +12,7 @@
 **[Home (PT-BR)](Início)**
 
 - [Pokébolas](Pokébolas)
+- [Receitas das Pokébolas](Receitas-das-Pokébolas)
 - [Bagas](Bagas)
 - [Tiers de Jogador](Tiers-de-Jogador)
 - [Exp. Share para Todos](Exp-Share-para-Todos)

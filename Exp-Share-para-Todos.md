@@ -12,8 +12,8 @@ O Multiplicador de EXP vai de 0 a 1, com duas casas decimais.
 
 ## Itens segurados
 
-- **Ovo da Sorte:** só aumenta a experiência de quem está segurando.
-- **Compartilhador de Exp.:** quem segura um ganha +0.5× (configurável de 0 a 100) para cada membro do time segurando um Ovo da Sorte, dividido entre todos os que seguram um Compartilhador de Exp. Fica 3.5× com cinco Ovos da Sorte e um Compartilhador de Exp., ou 2× para cada um com quatro Ovos da Sorte e dois Compartilhadores de Exp.
+- <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/lucky_egg.png" width="24" height="24" title="Ovo da Sorte" alt="Ovo da Sorte"> **Ovo da Sorte:** só aumenta a experiência de quem está segurando.
+- <img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/cobblemon/exp_share.png" width="24" height="24" title="Compartilhador de Exp." alt="Compartilhador de Exp."> **Compartilhador de Exp.:** quem segura um ganha +0.5× (configurável de 0 a 100) para cada membro do time segurando um Ovo da Sorte, dividido entre todos os que seguram um Compartilhador de Exp. Fica 3.5× com cinco Ovos da Sorte e um Compartilhador de Exp., ou 2× para cada um com quatro Ovos da Sorte e dois Compartilhadores de Exp.
 
 ## Regras
 

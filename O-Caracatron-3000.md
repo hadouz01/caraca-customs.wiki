@@ -1,5 +1,7 @@
 [English](Caracatron-3000) | **Português (Brasil)**
 
+<img src="https://raw.githubusercontent.com/wiki/hadouz01/caraca-customs/images/items/caraca_customs/caracatron_3000.png" width="48" height="48" title="Caracatron 3000" alt="Caracatron 3000">
+
 Um aparelho de mão (na aba Cobblemon: Itens utilitários) que abre uma tela parecida com a da Pokédex, com o progresso do seu [tier](Tiers-de-Jogador).
 
 - **Scanner:** segurar o botão de usar com o Caracatron abre o scanner da Pokédex do Cobblemon, que escaneia Pokémon mais rápido que uma Pokédex (2× por padrão, de 1× a 5× na opção Velocidade de Scan do Caracatron). Um clique rápido abre o Caracatron.
